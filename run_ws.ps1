@@ -1,0 +1,1 @@
+$env:PLATFORMIO_CORE_DIR="D:\Dev\PlatformIO\core"; $env:Path="D:\Dev\Git\cmd;D:\Dev\Python;D:\Dev\Python\Scripts;"+$env:Path; & "D:\Dev\PlatformIO\core\penv\Scripts\pio.exe" run -d "D:\Dev\PlatformIO\projects\esp32s3-tft" -t upload --upload-port COM3 *> "D:\Dev\PlatformIO\projects\esp32s3-tft\build_ws.log"; Write-Output ("EXIT=" + $LASTEXITCODE)

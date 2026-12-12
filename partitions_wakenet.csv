@@ -1,0 +1,9 @@
+# ESP32-S3 16MB：沿用 Arduino 默认布局（NVS/OTA 位置不变，设置不丢），
+# 末尾切出 1MB 给 esp-sr 的 WakeNet 模型分区（label 必须是 model）。
+# Name,   Type, SubType, Offset,   Size,     Flags
+nvs,      data, nvs,     0x9000,   0x5000,
+otadata,  data, ota,     0xe000,   0x2000,
+app0,     app,  ota_0,   0x10000,  0x300000,
+app1,     app,  ota_1,   0x310000, 0x300000,
+spiffs,   data, spiffs,  0x610000, 0x6F0000,
+model,    data, spiffs,  0xD00000, 0x100000,
